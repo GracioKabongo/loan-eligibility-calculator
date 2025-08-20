@@ -1,10 +1,10 @@
-# 🏦 Calculadora de Elegibilidade de Empréstimo - Moçambique
+# Calculadora de Elegibilidade de Empréstimo - Moçambique
 
 Uma aplicação web completa para avaliar a elegibilidade de empréstimos pessoais em Moçambique, desenvolvida com React.js no frontend e Node.js/Express no backend. O sistema inclui validações robustas, cálculos financeiros precisos adaptados ao mercado moçambicano e geração de relatórios em PDF.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
-### ✨ Principais Características
+### Principais Características
 
 - **Interface Intuitiva**: Formulário multi-etapas com design responsivo
 - **Validações Robustas**: Validação de BI, dados financeiros e critérios de elegibilidade
@@ -14,26 +14,26 @@ Uma aplicação web completa para avaliar a elegibilidade de empréstimos pessoa
 - **Análise Completa**: Avaliação de capacidade de pagamento e risco
 - **Moeda Local**: Todos os valores em Meticais (MZN)
 
-### 🎯 Funcionalidades Detalhadas
+### Funcionalidades Detalhadas
 
-#### 📋 Coleta de Dados
+#### Coleta de Dados
 - **Dados Pessoais**: Nome, BI, data de nascimento, estado civil, dependentes
 - **Dados Financeiros**: Renda bruta/líquida, gastos mensais, valor solicitado, prazo
 - **Dados Profissionais**: Tipo de emprego, tempo no emprego atual, empregador
 
-#### 🔍 Análise e Avaliação
+#### Análise e Avaliação
 - **Validação de BI**: Verificação automática da validade do documento
 - **Cálculo de Score**: Algoritmo que considera idade, renda, estabilidade profissional
 - **Análise de Risco**: Avaliação baseada em critérios bancários estabelecidos
 - **Capacidade de Pagamento**: Cálculo do comprometimento de renda
 
-#### 📊 Resultados
+#### Resultados
 - **Status da Aprovação**: Aprovado, Negado ou Análise Manual
 - **Valor Aprovado**: Montante máximo liberado baseado no perfil
 - **Condições do Empréstimo**: Taxa de juros, prazo recomendado, parcela mensal
 - **Relatório Detalhado**: Documento PDF com todos os detalhes da análise
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 ### Frontend
 - **React.js 18**: Biblioteca principal para interface do usuário
@@ -55,7 +55,7 @@ Uma aplicação web completa para avaliar a elegibilidade de empréstimos pessoa
 - **Prettier**: Formatação automática de código
 - **Nodemon**: Auto-restart do servidor durante desenvolvimento
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projecto
 
 ```
 loan-eligibility-calculator/
@@ -85,7 +85,7 @@ loan-eligibility-calculator/
 └── README.md               # Este arquivo
 ```
 
-## 🚀 Como Executar o Projeto
+## Como Executar o Projecto
 
 ### Pré-requisitos
 - Node.js (versão 16 ou superior)
@@ -116,7 +116,7 @@ A aplicação estará disponível em `http://localhost:5173`
 ### 4. Acesso à Aplicação
 Abra seu navegador e acesse `http://localhost:5173` para usar a calculadora.
 
-## 📖 Como Usar
+## Como Usar
 
 ### Passo 1: Dados Pessoais
 - Preencha seu nome completo
@@ -142,7 +142,7 @@ Abra seu navegador e acesse `http://localhost:5173` para usar a calculadora.
 - Confira os detalhes do empréstimo aprovado
 - Baixe o relatório em PDF com todos os detalhes
 
-## 🔧 API Endpoints
+## API Endpoints
 
 ### Health Check
 ```
@@ -164,7 +164,7 @@ Gera relatório em PDF com os resultados da análise.
 
 Para documentação completa da API, consulte [docs/API.md](docs/API.md).
 
-## 🧮 Algoritmo de Avaliação
+## Algoritmo de Avaliação
 
 ### Critérios de Elegibilidade
 1. **Idade**: Entre 18 e 70 anos
@@ -198,7 +198,7 @@ O score é calculado considerando:
 - Critérios de elegibilidade baseados na realidade econômica local
 - Formatação de valores em conformidade com padrões locais
 
-## 🎨 Design e UX
+## Design e UX
 
 ### Princípios de Design
 - **Simplicidade**: Interface limpa e intuitiva
@@ -212,7 +212,7 @@ O score é calculado considerando:
 - **Alerta**: Vermelho (#EF4444) - Erros e negações
 - **Neutro**: Cinza (#6B7280) - Textos e elementos secundários
 
-## 🧪 Testes
+## Testes
 
 ### Casos de Teste Implementados
 - Validação de CPF inválido
@@ -232,7 +232,7 @@ cd frontend
 npm test
 ```
 
-## 🔒 Segurança
+## Segurança
 
 ### Medidas Implementadas
 - **Validação de Entrada**: Todos os dados são validados no frontend e backend
@@ -241,7 +241,7 @@ npm test
 - **Helmet**: Headers de segurança configurados
 - **Rate Limiting**: Proteção contra spam de requisições
 
-## 📈 Melhorias Futuras
+## Melhorias Futuras
 
 ### Funcionalidades Planejadas
 - [ ] Integração com bureau de crédito real
@@ -264,7 +264,7 @@ npm test
 - [ ] Performance optimization
 - [ ] Implementação de WebSockets para updates em tempo real
 
-## 🤝 Contribuição
+## Contribuição
 
 Contribuições são bem-vindas! Para contribuir:
 
@@ -280,25 +280,22 @@ Contribuições são bem-vindas! Para contribuir:
 - Atualize a documentação quando necessário
 - Use mensagens de commit descritivas
 
-## 📄 Licença
+## Licença
 
 Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
 
-## 👨‍💻 Autor
+## Autor
 
 **Seu Nome**
-- GitHub: [@seu-usuario](https://github.com/seu-usuario)
-- LinkedIn: [Seu Perfil](https://linkedin.com/in/seu-perfil)
-- Email: seu.email@exemplo.com
+- GitHub: [@seu-usuario](https://github.com/GracioKabongo)
+- Email: graciolumbala01@gmail.com
 
-## 🙏 Agradecimentos
+## Agradecimentos
 
 - Inspiração em sistemas bancários reais
 - Comunidade React.js e Node.js
 - Bibliotecas open source utilizadas
 - Feedback de usuários e desenvolvedores
 
----
 
-⭐ Se este projeto foi útil para você, considere dar uma estrela no repositório!
 
